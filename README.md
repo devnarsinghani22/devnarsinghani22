@@ -24,6 +24,10 @@ I make honest food easy to choose, and I build my own AI to do it.
 - [Why I Sleep 8 Hours Every Night](https://devnarsinghani22.github.io/writing/why-i-sleep-8-hours/)
 - [The AI Marketing Stack I Built Without Being an Engineer](https://devnarsinghani22.github.io/writing/my-ai-marketing-stack/)
 
+## Published elsewhere
+
+- [Indian Needs a Stronger Food-Labelling Framework](https://thewire.in/health/indian-needs-a-stronger-food-labelling-framework), The Wire, 10 Dec 2026 (with Taniya Sah)
+
 ## Guides and tools
 
 - [India Label Index 2026](https://devnarsinghani22.github.io/india-label-index/)
