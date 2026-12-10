@@ -26,7 +26,7 @@ I make honest food easy to choose, and I build my own AI to do it.
 
 ## Published elsewhere
 
-- [Indian Needs a Stronger Food-Labelling Framework](https://thewire.in/health/indian-needs-a-stronger-food-labelling-framework), The Wire, 10 Dec 2026 (with Taniya Sah)
+- [India Needs a Stronger Food-Labelling Framework](https://thewire.in/health/indian-needs-a-stronger-food-labelling-framework), The Wire, 10 Dec 2026 (with Taniya Sah)
 
 ## Guides and tools
 
